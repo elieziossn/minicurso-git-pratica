@@ -47,3 +47,34 @@ Ele não contém nenhum projeto real, serve apenas para você exercitar, com seg
 - O commit aparece corretamente no repositório no GitHub (não basta ter commitado só localmente).
 - O arquivo segue o caminho e o formato pedidos (`turma/seu-nome.md`).
 - Entrega feita dentro do prazo combinado em aula.
+
+# ............................
+## Atividade adicional: praticando branches
+
+
+1. Crie uma branch com o seu nome, a partir da `main` já atualizada:
+
+   ```
+   git checkout -b branch/seu-nome
+   ```
+
+2. Edite o arquivo `turma/seu-nome.md` e acrescente uma segunda linha contando algo que te surpreendeu na aula.
+
+3. Adicione e registre a mudança:
+
+   ```
+   git add turma/seu-nome.md
+   git commit -m "Atualiza reflexão de <seu nome> na branch"
+   ```
+
+4. Envie a branch — repare que, diferente da atividade principal, agora o destino não é `main`, e sim o nome da sua branch:
+
+   ```
+   git push origin branch/seu-nome
+   ```
+
+5. No site do GitHub, confirme duas coisas:
+   (a) a nova branch aparece na lista de branches do repositório;
+   (b) o arquivo `turma/seu-nome.md` na `main` continua com a versão de antes, sem a segunda linha. A mudança ficou isolada na sua branch.
+   
+7. Quer ir ainda mais além? Abra um **Pull Request** comparando sua branch com a `main`, só para ver como fica a tela de comparação. Não precisa concluir o merge, isso a gente faz juntos em uma próxima aula.
